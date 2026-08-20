@@ -4,13 +4,21 @@
 
 ### Full-Stack Software Engineer
 
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis" />
+</p>
+
 Cairo, Egypt · [Portfolio](https://abdelrahman-hegab.com) · [LinkedIn](https://www.linkedin.com/in/abdelrahman-hegab-4779aa1a6/) · [Email](mailto:me@abdelrahman-hegab.com)
 
 </div>
 
 ## About
 
-I’m a full-stack software engineer with 5 years of experience building fintech and web products. I enjoy taking a product from a rough idea to a reliable, easy-to-use feature.
+I’m a full-stack software engineer building fintech and web products. I enjoy taking a product from a rough idea to a reliable, easy-to-use feature.
 
 At Spare Payments, I work across the Angular, Ionic, and Node.js payment stack behind 9M+ transactions for 70K+ users across 200+ merchants. My recent work includes payment gateway integrations, partner redirects, financial reporting, production observability, and merchant receipt printing.
 
