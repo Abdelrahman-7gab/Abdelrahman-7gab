@@ -36,12 +36,6 @@ At Spare Payments, I work across the Angular, Ionic, and Node.js payment stack b
 - Improving production debugging with structured logs and distributed tracing
 - Supporting reliable receipt printing across web and Electron for merchant devices
 
-## Selected work
-
-- [MCPRunner](https://github.com/Abdelrahman-7gab/MCPRunner) — a small cross-platform CLI for running scripts with environment variables
-- [Musicpedia](https://musicpedia.abdelrahman-hegab.com) — an Angular music discovery experience
-- [Portfolio](https://abdelrahman-hegab.com) — my personal site and résumé
-
 ---
 
 I’m always interested in thoughtful products, good engineering conversations, and useful software.
