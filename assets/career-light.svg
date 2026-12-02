@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="424" viewBox="0 0 880 424" role="img" aria-labelledby="t">
+<title id="t">Career: Spare Payments, Full-stack software engineer, 2024-3 to now; Alfan, Frontend engineer · UAE, remote, 2023-1 to 2024-4; TensorGraph.io, Software engineer · part-time, 2021-8 to 2023-1.</title>
+<style>
+  .sans { font-family: 'Mona Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  .kicker { font: 500 12px 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: .22em; fill: #4C5258; }
+  .label { font: 500 11px 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: .08em; fill: #5F656C; }
+  .rise { animation: rise .7s cubic-bezier(.2,.8,.2,1) both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+  .bar { animation: grow .9s cubic-bezier(.2,.8,.2,1) both; transform-box: fill-box; transform-origin: left; }
+  @keyframes grow { from { transform: scaleX(0); } }
+  .pulse { animation: pulse 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes pulse { 50% { opacity: .3; transform: scale(.6); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x=".5" y=".5" width="879" height="423" rx="28" fill="#F5F6F7" stroke="#E3E6E9"/>
+
+<text x="56" y="72" class="kicker">CAREER · SINCE 2021</text>
+<text x="56" y="124" class="sans" font-size="40" font-weight="700" letter-spacing="-.8" fill="#0B0C0E">5 years <tspan fill="#5F656C">of work</tspan></text>
+<line x1="320" y1="148" x2="320" y2="348" stroke="#E3E6E9"/><text x="326" y="160" class="label">2021</text><line x1="404" y1="148" x2="404" y2="348" stroke="#E3E6E9"/><text x="410" y="160" class="label">2022</text><line x1="488" y1="148" x2="488" y2="348" stroke="#E3E6E9"/><text x="494" y="160" class="label">2023</text><line x1="572" y1="148" x2="572" y2="348" stroke="#E3E6E9"/><text x="578" y="160" class="label">2024</text><line x1="656" y1="148" x2="656" y2="348" stroke="#E3E6E9"/><text x="662" y="160" class="label">2025</text><line x1="740" y1="148" x2="740" y2="348" stroke="#E3E6E9"/><text x="746" y="160" class="label">2026</text>
+<rect x="56.5" y="176.5" width="767" height="52" rx="16" fill="#FFFFFF" stroke="#E3E6E9"/><text x="76" y="199" class="sans" font-size="16" font-weight="600" letter-spacing="-.2" fill="#0B0C0E">Spare Payments</text><text x="76" y="217" class="sans" font-size="13" fill="#4C5258">Full-stack software engineer</text><rect class="bar" style="animation-delay:0.20s" x="586" y="196" width="231" height="12" rx="6" fill="#A4500C"/><circle class="pulse" cx="817" cy="202" r="9" fill="rgba(164,80,12,0.10)" stroke="rgba(164,80,12,0.35)"/><rect x="56.5" y="240.5" width="767" height="52" rx="16" fill="#FFFFFF" stroke="#E3E6E9"/><text x="76" y="263" class="sans" font-size="16" font-weight="600" letter-spacing="-.2" fill="#0B0C0E">Alfan</text><text x="76" y="281" class="sans" font-size="13" fill="#4C5258">Frontend engineer · UAE, remote</text><rect class="bar" style="animation-delay:0.35s" x="488" y="260" width="105" height="12" rx="6" fill="#0B0C0E"/><rect x="56.5" y="304.5" width="767" height="52" rx="16" fill="#FFFFFF" stroke="#E3E6E9"/><text x="76" y="327" class="sans" font-size="16" font-weight="600" letter-spacing="-.2" fill="#0B0C0E">TensorGraph.io</text><text x="76" y="345" class="sans" font-size="13" fill="#4C5258">Software engineer · part-time</text><rect class="bar" style="animation-delay:0.50s" x="369" y="324" width="119" height="12" rx="6" fill="#0B0C0E"/>
+<text x="56" y="394" class="label">GERMAN UNIVERSITY IN CAIRO · B.E. COMPUTER SCIENCE AND ENGINEERING · 2018 — 2023</text>
+</svg>
